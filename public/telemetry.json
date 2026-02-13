@@ -1,0 +1,267 @@
+{
+  "exported_at": "2026-02-13T18:45:37.697575Z",
+  "system": {
+    "ollama": "up",
+    "grpc_pipeline": "up",
+    "db_tables": 11,
+    "db_indexes": 22
+  },
+  "inference": {
+    "total_queries": 13,
+    "avg_duration_ms": 29737.8,
+    "total_response_bytes": 5165,
+    "cache_entries": 1,
+    "cache_hits": 1,
+    "cache_hit_rate": 7.7
+  },
+  "models": [
+    {
+      "name": "llama3.2",
+      "queries": 8,
+      "avg_ms": 45417.1
+    },
+    {
+      "name": "deepseek",
+      "queries": 4,
+      "avg_ms": 5322.0
+    },
+    {
+      "name": "fast-sashi",
+      "queries": 1,
+      "avg_ms": 1967.0
+    }
+  ],
+  "duration_histogram": [
+    {
+      "bucket": "<1s",
+      "count": 3
+    },
+    {
+      "bucket": "1-3s",
+      "count": 2
+    },
+    {
+      "bucket": "5-10s",
+      "count": 1
+    },
+    {
+      "bucket": ">10s",
+      "count": 7
+    }
+  ],
+  "recent_queries": [
+    {
+      "id": 13,
+      "timestamp": "2026-02-13 17:48:53",
+      "model": "fast-sashi",
+      "prompt": "what is 2+2? one word",
+      "response_bytes": 4,
+      "duration_ms": 1967
+    },
+    {
+      "id": 12,
+      "timestamp": "2026-02-08 17:47:53",
+      "model": "llama3.2",
+      "prompt": "what is a 88keys",
+      "response_bytes": 1137,
+      "duration_ms": 80162
+    },
+    {
+      "id": 11,
+      "timestamp": "2026-02-08 17:45:44",
+      "model": "llama3.2",
+      "prompt": "what is a .ini file",
+      "response_bytes": 1953,
+      "duration_ms": 76916
+    },
+    {
+      "id": 10,
+      "timestamp": "2026-02-08 17:37:59",
+      "model": "llama3.2",
+      "prompt": "--interactive",
+      "response_bytes": 0,
+      "duration_ms": 47
+    },
+    {
+      "id": 9,
+      "timestamp": "2026-02-08 17:36:03",
+      "model": "llama3.2",
+      "prompt": "what is a .ini file",
+      "response_bytes": 2023,
+      "duration_ms": 75660
+    },
+    {
+      "id": 8,
+      "timestamp": "2026-02-08 17:32:54",
+      "model": "llama3.2",
+      "prompt": "say hello in 3 words",
+      "response_bytes": 12,
+      "duration_ms": 58320
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-02-08 17:27:55",
+      "model": "llama3.2",
+      "prompt": "what is 2+2? one word answer",
+      "response_bytes": 5,
+      "duration_ms": 22446
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-02-08 17:05:44",
+      "model": "deepseek",
+      "prompt": "--interactive",
+      "response_bytes": 0,
+      "duration_ms": 13385
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-02-08 17:02:02",
+      "model": "deepseek",
+      "prompt": "sudo apt update",
+      "response_bytes": 0,
+      "duration_ms": 788
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-02-08 16:55:09",
+      "model": "deepseek",
+      "prompt": "time",
+      "response_bytes": 0,
+      "duration_ms": 6118
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-02-08 16:01:19",
+      "model": "deepseek",
+      "prompt": "aay",
+      "response_bytes": 20,
+      "duration_ms": 997
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-02-05 13:43:48",
+      "model": "llama3.2",
+      "prompt": "What is the capital of France? One word.",
+      "response_bytes": 6,
+      "duration_ms": 2189
+    },
+    {
+      "id": 1,
+      "timestamp": "2026-02-05 13:43:40",
+      "model": "llama3.2",
+      "prompt": "What is 2+2? One word answer.",
+      "response_bytes": 5,
+      "duration_ms": 47597
+    }
+  ],
+  "recent_commits": [
+    {
+      "hash": "bcef945",
+      "message": "timestamped filetree for directory monitoring",
+      "branch": "main",
+      "files_changed": 1,
+      "lines_added": 128,
+      "lines_deleted": 0,
+      "timestamp": "2026-02-05 16:58:37"
+    },
+    {
+      "hash": "ced0902",
+      "message": "Bash history",
+      "branch": "main",
+      "files_changed": 2,
+      "lines_added": 478,
+      "lines_deleted": 0,
+      "timestamp": "2026-02-05 16:55:11"
+    },
+    {
+      "hash": "b3a0222",
+      "message": "Documentation updates",
+      "branch": "main",
+      "files_changed": 2,
+      "lines_added": 396,
+      "lines_deleted": 0,
+      "timestamp": "2026-02-05 16:46:18"
+    },
+    {
+      "hash": "4c1981b",
+      "message": "filetree update - strucure changes",
+      "branch": "main",
+      "files_changed": 1,
+      "lines_added": 125,
+      "lines_deleted": 0,
+      "timestamp": "2026-02-05 16:29:53"
+    },
+    {
+      "hash": "1904374",
+      "message": "created smart alias tp predesign lombock and yaml webhooks",
+      "branch": "main",
+      "files_changed": 1,
+      "lines_added": 122,
+      "lines_deleted": 0,
+      "timestamp": "2026-02-05 15:58:31"
+    }
+  ],
+  "claude_sessions": {
+    "total_messages": 220,
+    "recent": [
+      {
+        "project": "/home/tmdev012",
+        "messages": 5,
+        "last_seen": "2026-02-08T14:52:41.798000"
+      },
+      {
+        "project": "/home/tmdev012",
+        "messages": 6,
+        "last_seen": "2026-02-07T05:38:26.501000"
+      },
+      {
+        "project": "/home/tmdev012",
+        "messages": 5,
+        "last_seen": "2026-02-07T04:46:18.917000"
+      },
+      {
+        "project": "/home/tmdev012",
+        "messages": 5,
+        "last_seen": "2026-02-05T23:25:05.820000"
+      },
+      {
+        "project": "/home/tmdev012",
+        "messages": 3,
+        "last_seen": "2026-02-05T21:52:51.943000"
+      }
+    ]
+  },
+  "mcp_tools": [
+    {
+      "name": "claude",
+      "category": "model",
+      "enabled": true
+    },
+    {
+      "name": "core",
+      "category": "core",
+      "enabled": true
+    },
+    {
+      "name": "deepseek",
+      "category": "model",
+      "enabled": true
+    },
+    {
+      "name": "gmail",
+      "category": "protocol",
+      "enabled": true
+    },
+    {
+      "name": "llama",
+      "category": "model",
+      "enabled": true
+    },
+    {
+      "name": "voice",
+      "category": "protocol",
+      "enabled": true
+    }
+  ]
+}

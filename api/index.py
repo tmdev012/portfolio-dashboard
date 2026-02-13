@@ -2,9 +2,10 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 import json
+import os
 import urllib.request
 
-app = FastAPI(title="Portfolio API", version="1.0.0")
+app = FastAPI(title="Portfolio API", version="2.0.0")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 
 GITHUB_USER = "tmdev012"
@@ -34,6 +35,17 @@ def get_repos():
     }
 
 
+@app.get("/api/telemetry")
+def get_telemetry():
+    """Serve AI infrastructure telemetry from exported snapshot."""
+    tele_path = os.path.join(os.path.dirname(__file__), "..", "public", "telemetry.json")
+    try:
+        with open(tele_path) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return {"error": "telemetry.json not found — run export-telemetry.sh"}
+
+
 @app.get("/api/stats")
 def get_stats():
     """Aggregate portfolio statistics."""
@@ -56,4 +68,4 @@ def get_stats():
 
 @app.get("/api/health")
 def health():
-    return {"status": "ok", "service": "portfolio-dashboard"}
+    return {"status": "ok", "service": "portfolio-dashboard", "version": "2.0.0"}
